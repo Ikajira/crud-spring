@@ -1,0 +1,36 @@
+app:
+  name: "DataDash Analytics Platform"
+  version: "1.0.0"
+  debug: false
+
+dashboard:
+  theme: "light"
+  primary_color: "#3B82F6"
+  secondary_color: "#10B981"
+  chart_height: 500
+  animation_enabled: true
+
+data:
+  max_upload_size_mb: 100
+  supported_formats:
+    - ".csv"
+    - ".xlsx"
+    - ".xls"
+    - ".json"
+  auto_clean: true
+  max_rows_preview: 1000
+
+analysis:
+  max_clusters: 10
+  correlation_threshold: 0.7
+  outlier_threshold: 1.5
+
+export:
+  default_format: "csv"
+  include_charts: true
+  compress: false
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  max_size_mb: 10

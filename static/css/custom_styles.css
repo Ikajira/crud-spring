@@ -1,0 +1,91 @@
+/* Estilos customizados para DataDash */
+
+.main-header {
+    font-size: 2.5rem;
+    color: #1E3A8A;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #1E3A8A, #3B82F6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.metric-card {
+    background-color: #F8FAFC;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid #3B82F6;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stPlotlyChart {
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #E5E7EB;
+    padding: 1rem;
+}
+
+.stButton > button {
+    background: linear-gradient(90deg, #3B82F6, #1D4ED8);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(90deg, #1D4ED8, #1E3A8A);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.sidebar .sidebar-content {
+    background: linear-gradient(180deg, #F8FAFC, #F1F5F9);
+}
+
+h1, h2, h3 {
+    color: #1E3A8A;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.stAlert {
+    border-radius: 8px;
+}
+
+.stDataFrame {
+    border-radius: 8px;
+    border: 1px solid #E5E7EB;
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.stPlotlyChart, .metric-card, .stDataFrame {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .main-header {
+        font-size: 2rem;
+    }
+    
+    .metric-card {
+        padding: 1rem;
+    }
+}
